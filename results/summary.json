@@ -1,0 +1,387 @@
+{
+ "A": {
+  "alerts": 70697861,
+  "checksum_alerts": 68328212,
+  "attack": {
+   "FTP-BruteForce": {
+    "labelled_flows": 193360,
+    "alerted_flows": 0,
+    "rate": 0.0,
+    "first_alert": null,
+    "signatures": []
+   },
+   "SSH-Bruteforce": {
+    "labelled_flows": 187589,
+    "alerted_flows": 47,
+    "rate": 0.03,
+    "first_alert": "2018-02-14T16:59:38.052737+0000",
+    "signatures": [
+     [
+      "ET SCAN Potential SSH Scan",
+      46
+     ],
+     [
+      "ET INFO SSH-2.0-Go version string Observed in Network Traffic",
+      1
+     ]
+    ]
+   }
+  },
+  "other_alerts": 2369602,
+  "other_by_category": [
+   [
+    "Misc activity",
+    1184764
+   ],
+   [
+    "Generic Protocol Command Decode",
+    1099959
+   ],
+   [
+    "A Network Trojan was detected",
+    35729
+   ],
+   [
+    "Unknown Traffic",
+    33994
+   ],
+   [
+    "Attempted Information Leak",
+    5188
+   ],
+   [
+    "Detection of a Network Scan",
+    4021
+   ],
+   [
+    "Potentially Bad Traffic",
+    3388
+   ],
+   [
+    "Decode of an RPC Query",
+    1650
+   ],
+   [
+    "Misc Attack",
+    746
+   ],
+   [
+    "Unsuccessful User Privilege Gain",
+    92
+   ]
+  ],
+  "other_top_signatures": [
+   [
+    "ET INFO RDP - Response To External Host",
+    1169774
+   ],
+   [
+    "SURICATA IPv4 total length smaller than header size",
+    579144
+   ],
+   [
+    "SURICATA Ethertype unknown",
+    232560
+   ],
+   [
+    "GPL NETBIOS SMB-DS IPC$ unicode share access",
+    101933
+   ],
+   [
+    "GPL NETBIOS SMB-DS IPC$ share access",
+    99594
+   ],
+   [
+    "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
+    62211
+   ],
+   [
+    "ET JA3 Hash - Possible Malware - Fake Firefox Font Update",
+    33994
+   ],
+   [
+    "ET EXPLOIT Possible ETERNALBLUE Probe MS17-010 (MSF style)",
+    17766
+   ],
+   [
+    "ET EXPLOIT Possible ETERNALBLUE Probe MS17-010 (Generic Flags)",
+    17766
+   ],
+   [
+    "GPL ICMP PING *NIX",
+    11202
+   ],
+   [
+    "SURICATA HTTP unable to match response to request",
+    10832
+   ],
+   [
+    "SURICATA HTTP Response excessive header repetition",
+    6080
+   ]
+  ],
+  "top_pairs": [
+   [
+    [
+     null,
+     null,
+     null
+    ],
+    813467
+   ],
+   [
+    [
+     "5.39.216.195",
+     "172.31.65.38",
+     3389
+    ],
+    3560
+   ],
+   [
+    [
+     "46.17.97.4",
+     "172.31.65.38",
+     3389
+    ],
+    2804
+   ],
+   [
+    [
+     "46.17.97.4",
+     "172.31.65.52",
+     3389
+    ],
+    2770
+   ],
+   [
+    [
+     "46.17.97.4",
+     "172.31.65.87",
+     3389
+    ],
+    2482
+   ],
+   [
+    [
+     "46.17.97.4",
+     "172.31.64.93",
+     3389
+    ],
+    2178
+   ],
+   [
+    [
+     "59.41.237.194",
+     "172.31.65.75",
+     null
+    ],
+    1858
+   ],
+   [
+    [
+     "46.17.97.4",
+     "172.31.65.89",
+     3389
+    ],
+    1850
+   ]
+  ]
+ },
+ "B": {
+  "alerts": 70931776,
+  "checksum_alerts": 68328212,
+  "attack": {
+   "FTP-BruteForce": {
+    "labelled_flows": 193360,
+    "alerted_flows": 192617,
+    "rate": 99.62,
+    "first_alert": "2018-02-14T14:33:26.718731+0000",
+    "signatures": [
+     [
+      "FTP brute-force - repeated login attempts from external source",
+      192622
+     ]
+    ]
+   },
+   "SSH-Bruteforce": {
+    "labelled_flows": 187589,
+    "alerted_flows": 93487,
+    "rate": 49.84,
+    "first_alert": "2018-02-14T16:59:38.052737+0000",
+    "signatures": [
+     [
+      "SSH brute-force - repeated login attempts from external source",
+      93487
+     ],
+     [
+      "ET SCAN Potential SSH Scan",
+      46
+     ],
+     [
+      "ET INFO SSH-2.0-Go version string Observed in Network Traffic",
+      1
+     ]
+    ]
+   }
+  },
+  "other_alerts": 2317408,
+  "other_by_category": [
+   [
+    "Misc activity",
+    1140558
+   ],
+   [
+    "Generic Protocol Command Decode",
+    1100329
+   ],
+   [
+    "Unknown Traffic",
+    29039
+   ],
+   [
+    "A Network Trojan was detected",
+    27476
+   ],
+   [
+    "Attempted Administrator Privilege Gain",
+    5527
+   ],
+   [
+    "Attempted Information Leak",
+    4752
+   ],
+   [
+    "Detection of a Network Scan",
+    4033
+   ],
+   [
+    "Potentially Bad Traffic",
+    3189
+   ],
+   [
+    "Decode of an RPC Query",
+    1650
+   ],
+   [
+    "Misc Attack",
+    684
+   ]
+  ],
+  "other_top_signatures": [
+   [
+    "ET INFO RDP - Response To External Host",
+    1125564
+   ],
+   [
+    "SURICATA IPv4 total length smaller than header size",
+    579144
+   ],
+   [
+    "SURICATA Ethertype unknown",
+    232560
+   ],
+   [
+    "GPL NETBIOS SMB-DS IPC$ unicode share access",
+    101982
+   ],
+   [
+    "GPL NETBIOS SMB-DS IPC$ share access",
+    99614
+   ],
+   [
+    "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
+    63442
+   ],
+   [
+    "ET JA3 Hash - Possible Malware - Fake Firefox Font Update",
+    29039
+   ],
+   [
+    "ET EXPLOIT Possible ETERNALBLUE Probe MS17-010 (MSF style)",
+    13640
+   ],
+   [
+    "ET EXPLOIT Possible ETERNALBLUE Probe MS17-010 (Generic Flags)",
+    13640
+   ],
+   [
+    "GPL ICMP PING *NIX",
+    11202
+   ],
+   [
+    "SURICATA HTTP unable to match response to request",
+    9306
+   ],
+   [
+    "SURICATA HTTP Response excessive header repetition",
+    6745
+   ]
+  ],
+  "top_pairs": [
+   [
+    [
+     null,
+     null,
+     null
+    ],
+    813467
+   ],
+   [
+    [
+     "18.221.219.4",
+     "172.31.69.25",
+     21
+    ],
+    192596
+   ],
+   [
+    [
+     "13.58.98.64",
+     "172.31.69.25",
+     22
+    ],
+    93533
+   ],
+   [
+    [
+     "5.39.216.195",
+     "172.31.65.38",
+     3389
+    ],
+    3560
+   ],
+   [
+    [
+     "46.17.97.4",
+     "172.31.65.38",
+     3389
+    ],
+    2803
+   ],
+   [
+    [
+     "46.17.97.4",
+     "172.31.65.52",
+     3389
+    ],
+    2802
+   ],
+   [
+    [
+     "46.17.97.4",
+     "172.31.65.87",
+     3389
+    ],
+    2483
+   ],
+   [
+    [
+     "46.17.97.4",
+     "172.31.65.51",
+     3389
+    ],
+    2479
+   ]
+  ]
+ }
+}

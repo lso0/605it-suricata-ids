@@ -1,0 +1,8 @@
+# dataset and captures stay out of the repository
+*.pcap
+*.pcapng
+data/
+# editor and OS files
+.DS_Store
+*~
+~$*
